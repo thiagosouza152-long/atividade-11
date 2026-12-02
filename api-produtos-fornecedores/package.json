@@ -1,0 +1,14 @@
+{
+  "name": "api-produtos-fornecedores",
+  "version": "1.0.0",
+  "description": "API simples de produtos e fornecedores com Node.js, Express e MySQL",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.14.0"
+  }
+}
